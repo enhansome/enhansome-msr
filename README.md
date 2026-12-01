@@ -11,7 +11,7 @@ For examples of such work see the MSR conference's [Hall of Fame](http://2016.ms
   you can contribute.
   Alternatively, you can send me an [email](mailto:dds@aueb.gr)
   if you find the process too cumbersome or confusing.
-* For more awesome lists, see [awesome](https://github.com/sindresorhus/awesome) ⭐ 544,928 | 🐛 103 | 📅 2026-09-02.
+* For more awesome lists, see [awesome](https://github.com/sindresorhus/awesome) ⭐ 545,565 | 🐛 102 | 📅 2026-09-02.
 
 ## Contents
 
@@ -67,8 +67,8 @@ For examples of such work see the MSR conference's [Hall of Fame](http://2016.ms
 
 ## Tools
 
-* [PyDriller](https://github.com/ishepard/pydriller) ⭐ 977 | 🐛 9 | 🌐 Python | 📅 2026-09-26 - Python Framework to analyse Git repositories.
-* [RefactoringMiner](https://github.com/tsantalis/RefactoringMiner) ⭐ 517 | 🐛 16 | 🌐 Java | 📅 2026-11-29 - Library/API for detection of refactorings in changes of Java code.
+* [PyDriller](https://github.com/ishepard/pydriller) ⭐ 978 | 🐛 9 | 🌐 Python | 📅 2026-09-26 - Python Framework to analyse Git repositories.
+* [RefactoringMiner](https://github.com/tsantalis/RefactoringMiner) ⭐ 517 | 🐛 14 | 🌐 Java | 📅 2026-12-01 - Library/API for detection of refactorings in changes of Java code.
 * [Perceval](https://github.com/chaoss/grimoirelab-perceval) ⭐ 329 | 🐛 43 | 🌐 Python | 📅 2026-11-26 - Fetch repository data from tens of back-ends.
 * [astminer](https://github.com/JetBrains-Research/astminer) ⚠️ Archived - Library and tool for mining of path-based representations of code and other data derived from ASTs.
 * [DesigniteJava](https://github.com/tushartushar/DesigniteJava) ⭐ 194 | 🐛 18 | 🌐 Java | 📅 2025-03-21 - Compute source code metrics and detect a variety of implementation and design smells for Java.
@@ -76,7 +76,7 @@ For examples of such work see the MSR conference's [Hall of Fame](http://2016.ms
 * [Coming](https://github.com/SpoonLabs/coming/) ⭐ 101 | 🐛 27 | 🌐 Java | 📅 2024-11-13 - A Java framework for analyzing code changes and mining instances of change patterns from Git repositories.
 * [qmcalc](https://github.com/dspinellis/cqmetrics) ⭐ 69 | 🐛 4 | 🌐 C++ | 📅 2022-06-14 - Calculate quality metrics from C source code.
 * [VulData7](https://github.com/electricalwind/data7) ⭐ 45 | 🐛 4 | 🌐 Java | 📅 2019-01-11 - Java framework enabling the automated collection of commits fixing vulnerabilities that are reported in NVD (links NVD with Git).
-* [Puppeteer](https://github.com/tushartushar/Puppeteer) ⭐ 41 | 🐛 0 | 🌐 Python | 📅 2020-09-26 - Detect configuration smells in Puppet code.
+* [Puppeteer](https://github.com/tushartushar/Puppeteer) ⭐ 42 | 🐛 0 | 🌐 Python | 📅 2020-09-26 - Detect configuration smells in Puppet code.
 * [Maven-miner](https://github.com/diverse-project/maven-miner) ⭐ 34 | 🐛 14 | 🌐 Java | 📅 2022-09-01 - Java tools and infrastructure to resolve the whole Maven dependency graph, hosted in Maven Central, in the form of a [Neo4j](https://neo4j.com/) Graph.
 * [buckwheat](https://github.com/JetBrains-Research/buckwheat) ⭐ 24 | 🐛 2 | 🌐 Jupyter Notebook | 📅 2022-04-27 - Multi-language tokenizer for extracting identifiers from source code.
 * [Diggit](https://github.com/jrfaller/diggit) ⭐ 20 | 🐛 1 | 🌐 Ruby | 📅 2021-09-07 - Agile Ruby Tool to analyze Git repositories.
@@ -113,4 +113,4 @@ To the extent possible under law, [Diomidis Spinellis](http://www.spinellis.gr) 
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
